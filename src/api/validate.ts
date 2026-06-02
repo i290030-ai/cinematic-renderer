@@ -34,7 +34,7 @@ export function normalizeStoryboard(sb: Partial<Storyboard>): void {
     sb.scenes.forEach((scene, i) => {
       // Auto-assign id if missing
       if (!scene.id) {
-        (scene as Record<string, unknown>).id = `scene-${i + 1}`;
+        (scene as unknown as Record<string, unknown>).id = `scene-${i + 1}`;
       }
 
       // Default duration to 5 s if missing or invalid
@@ -56,7 +56,7 @@ export function normalizeStoryboard(sb: Partial<Storyboard>): void {
 
       // Drop malformed subtitles silently
       if (scene.subtitles !== undefined && !Array.isArray(scene.subtitles)) {
-        delete (scene as Record<string, unknown>).subtitles;
+        delete (scene as unknown as Record<string, unknown>).subtitles;
       }
     });
   }
