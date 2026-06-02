@@ -1,0 +1,39 @@
+{
+  "name": "cinematic-renderer",
+  "version": "1.0.0",
+  "description": "Reflective Animation Studio - cinematic video renderer using Remotion",
+  "scripts": {
+    "studio": "remotion studio",
+    "render:sample": "ts-node -P tsconfig.node.json render.ts sample-storyboard.json output/film.mp4",
+    "render": "ts-node -P tsconfig.node.json render.ts",
+    "build:bundle": "remotion bundle",
+    "build": "tsc -p tsconfig.server.json",
+    "start": "node dist/server.js",
+    "api": "ts-node -P tsconfig.node.json server.ts",
+    "server": "ts-node -P tsconfig.node.json server.ts",
+    "server:dev": "ts-node -P tsconfig.node.json --watch server.ts"
+  },
+  "dependencies": {
+    "@remotion/bundler": "^4.0.0",
+    "@remotion/cli": "^4.0.0",
+    "@remotion/renderer": "^4.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "remotion": "^4.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0"
+  },
+  "remotion": {
+    "entryPoint": "src/index.tsx"
+  }
+}

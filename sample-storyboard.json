@@ -1,0 +1,127 @@
+{
+  "title": "The Journey of Learning",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "backgroundMusic": "",
+  "backgroundMusicVolume": 0.12,
+  "scenes": [
+    {
+      "id": "scene-1",
+      "imageUrl": "https://picsum.photos/id/1043/1920/1080",
+      "narrationAudio": "",
+      "duration": 9,
+      "emotionalTone": "reflective",
+      "transition": "dissolve",
+      "title": "The Beginning",
+      "kenBurns": {
+        "startScale": 1.0,
+        "endScale": 1.06,
+        "startX": 0.1,
+        "endX": -0.1,
+        "startY": 0,
+        "endY": 0
+      },
+      "subtitles": [
+        { "text": "Every journey begins with a single step.", "start": 1.5, "end": 5.0 },
+        { "text": "This is where we start.", "start": 5.8, "end": 8.5 }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "imageUrl": "https://picsum.photos/id/1018/1920/1080",
+      "narrationAudio": "",
+      "duration": 10,
+      "emotionalTone": "contemplative",
+      "transition": "dissolve",
+      "title": "The Question",
+      "kenBurns": {
+        "startScale": 1.08,
+        "endScale": 1.0,
+        "startX": -0.05,
+        "endX": 0.05,
+        "startY": -0.05,
+        "endY": 0.05
+      },
+      "subtitles": [
+        { "text": "What does it mean to truly understand?", "start": 1.0, "end": 5.5 },
+        { "text": "To carry knowledge — and be changed by it.", "start": 6.5, "end": 9.5 }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "imageUrl": "https://picsum.photos/id/1060/1920/1080",
+      "narrationAudio": "",
+      "duration": 10,
+      "emotionalTone": "hopeful",
+      "transition": "dissolve",
+      "title": "The Path",
+      "kenBurns": {
+        "startScale": 1.0,
+        "endScale": 1.1,
+        "startX": 0,
+        "endX": 0,
+        "startY": 0.1,
+        "endY": -0.1
+      },
+      "subtitles": [
+        { "text": "Learning is not a destination.", "start": 1.0, "end": 4.5 },
+        { "text": "It is the path itself.", "start": 5.0, "end": 7.5 },
+        { "text": "And the path is always open.", "start": 8.0, "end": 9.8 }
+      ]
+    },
+    {
+      "id": "scene-4",
+      "imageUrl": "https://picsum.photos/id/1074/1920/1080",
+      "narrationAudio": "",
+      "duration": 10,
+      "emotionalTone": "inspirational",
+      "transition": "dissolve",
+      "title": "הרהור",
+      "kenBurns": {
+        "startScale": 1.05,
+        "endScale": 1.0,
+        "startX": 0,
+        "endX": 0,
+        "startY": 0,
+        "endY": 0
+      },
+      "subtitles": [
+        { "text": "כל שאלה פותחת עולם.", "start": 1.5, "end": 4.5 },
+        { "text": "כל תשובה מובילה לשאלה עמוקה יותר.", "start": 5.5, "end": 9.5 }
+      ]
+    },
+    {
+      "id": "scene-5",
+      "imageUrl": "https://picsum.photos/id/1040/1920/1080",
+      "narrationAudio": "",
+      "duration": 9,
+      "emotionalTone": "melancholic",
+      "transition": "fade",
+      "title": "Reflection",
+      "kenBurns": {
+        "startScale": 1.03,
+        "endScale": 1.08,
+        "startX": -0.08,
+        "endX": 0.08,
+        "startY": 0,
+        "endY": 0
+      },
+      "subtitles": [
+        { "text": "Some lessons stay with us for a lifetime.", "start": 1.0, "end": 5.0 },
+        { "text": "Others fade — and that is also part of learning.", "start": 5.8, "end": 8.8 }
+      ]
+    }
+  ],
+  "discussionSlide": {
+    "title": "שאלות לדיון",
+    "duration": 14,
+    "questions": [
+      "מה למדת על עצמך מהחוויה הזו?",
+      "אילו רגשות עלו בך במהלך הצפייה?",
+      "כיצד תוכל לקחת את מה שחווית ולהחיל אותו בחייך?",
+      "What question did this raise for you?",
+      "What would you do differently now?"
+    ]
+  }
+}

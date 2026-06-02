@@ -1,0 +1,17 @@
+node_modules/
+dist/
+dist-node/
+
+# Rendered output — often large binary files
+output/
+renders/
+
+# Environment secrets
+.env
+
+# Remotion build cache
+.remotion/
+
+# OS
+.DS_Store
+Thumbs.db

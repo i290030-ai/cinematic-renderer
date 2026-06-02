@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: cinematic-renderer
+    env: node
+    plan: free
+    region: oregon
+
+    # Install all deps (including devDeps for tsc), then compile server TS.
+    buildCommand: npm install && npm run build
+
+    # Run the compiled output — no ts-node overhead at runtime.
+    startCommand: npm start
+
+    # Render.com automatically sets PORT and RENDER_EXTERNAL_URL.
+    # Add RENDER_API_KEY in the Render dashboard (Environment tab) to secure the API.
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: RENDER_CONCURRENCY
+        value: "1"
+      # Set RENDER_API_KEY as a secret in the Render dashboard — do not put it here.
