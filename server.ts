@@ -16,7 +16,7 @@ import path from "path";
 import fs from "fs";
 import crypto from "crypto";
 
-import { validateStoryboard } from "./src/api/validate";
+import { validateStoryboard, normalizeStoryboard } from "./src/api/validate";
 import { startRenderJob, readStatus } from "./src/api/renderJob";
 import type { Storyboard } from "./src/types";
 
@@ -154,7 +154,11 @@ app.post("/render", requireApiKey, async (req: Request, res: Response): Promise<
     ...(backgroundMusicVolume !== undefined && { backgroundMusicVolume }),
   };
 
-  // Validate
+  // Normalize (fix tolerably-bad fields before validation)
+  normalizeStoryboard(storyboard);
+  console.log("[server] normalized storyboard:", JSON.stringify(storyboard, null, 2));
+
+  // Validate (hard rules only)
   const validation = validateStoryboard(storyboard);
   if (!validation.valid) {
     res.status(400).json({ error: "Invalid storyboard", details: validation.errors });
