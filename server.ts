@@ -36,7 +36,7 @@ const CORS_ORIGIN = process.env.CORS_ORIGIN ?? "*";
 const RENDERS_DIR = path.resolve(process.cwd(), "renders");
 
 // ─── Pilot-mode limits ────────────────────────────────────────────────────────
-const PILOT_MAX_SCENES = 6;
+const PILOT_MAX_SCENES = 15;
 const PILOT_FPS        = 24;
 const PILOT_WIDTH      = 1280;
 const PILOT_HEIGHT     = 720;
@@ -203,6 +203,8 @@ app.post("/render", requireApiKey, async (req: Request, res: Response): Promise<
       updatedAt: new Date().toISOString(),
     }, null, 2)
   );
+
+  console.log(`[server] Rendering storyboard with ${(storyboard.scenes ?? []).length} scenes`);
 
   // Fire-and-forget render (does NOT block the response)
   startRenderJob(projectId, storyboard as Storyboard, projectDir, HOST).catch((err) => {
